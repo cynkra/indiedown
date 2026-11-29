@@ -1,5 +1,32 @@
 <!-- NEWS.md is maintained by https://fledge.cynkra.com, contributors should not edit this file -->
 
+# indiedown 0.1.1.9066
+
+## Bug fixes
+
+- Check font faces next to font files and polish font messages (#158).
+
+## Chore
+
+- Sync GitHub Actions workflows with the template (#165).
+
+- Auto-update from GitHub Actions (#148).
+
+- Auto-update from GitHub Actions (#163).
+
+- Auto-update from GitHub Actions (#161).
+
+- Label the font for the `pdf()` sans family in the toolchain record of `expect_pdf_snapshot()` (#159).
+
+## Documentation
+
+- State the goals and non-goals (#123).
+
+## Testing
+
+- Skip the mocked `expect_pdf_snapshot()` tests without sysfonts or showtext (#162).
+
+
 # indiedown 0.1.1.9065
 
 ## Bug fixes
