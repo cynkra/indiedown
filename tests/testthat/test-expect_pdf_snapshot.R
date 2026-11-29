@@ -262,6 +262,8 @@ test_that("a skipped PDF snapshot keeps its snapshot files", {
 
 test_that("a failed rendering keeps the snapshot files", {
   skip_if_not_installed("rmarkdown")
+  skip_if_not_installed("sysfonts")
+  skip_if_not_installed("showtext")
   local_mocked_bindings(skip_if_no_pdf_snapshot = function() invisible(TRUE))
   kept <- c("doc-page-01.png", "doc-environment.txt")
   dir <- local_snaps(c(kept, "unused-page-01.png"))
@@ -972,6 +974,7 @@ test_that("expect_pdf_snapshot() can use the fonts of the system", {
   skip_if_not(is_linux(), "PDF snapshots are tested on Linux only")
   skip_if_not_installed("pdftools")
   skip_if_not_installed("callr")
+  skip_if_not_installed("sysfonts")
   local_mocked_bindings(skip_if_no_pdf_snapshot = function() invisible(TRUE))
   local_mocked_render()
 
@@ -995,6 +998,7 @@ test_that("expect_pdf_snapshot() fails if the document has fewer pages", {
   skip_if_not(is_linux(), "PDF snapshots are tested on Linux only")
   skip_if_not_installed("pdftools")
   skip_if_not_installed("callr")
+  skip_if_not_installed("sysfonts")
   local_mocked_bindings(skip_if_no_pdf_snapshot = function() invisible(TRUE))
   pages <- 2
   local_mocked_render(function() pages)
@@ -1036,6 +1040,7 @@ test_that("expect_pdf_snapshot() fails if the document has more pages", {
   skip_if_not(is_linux(), "PDF snapshots are tested on Linux only")
   skip_if_not_installed("pdftools")
   skip_if_not_installed("callr")
+  skip_if_not_installed("sysfonts")
   local_mocked_bindings(skip_if_no_pdf_snapshot = function() invisible(TRUE))
   pages <- 1
   local_mocked_render(function() pages)
@@ -1231,6 +1236,7 @@ test_that("the text of plots is embedded with showtext, not referred to", {
 
 test_that("expect_pdf_snapshot() hides the fonts of the system from the font lookup", {
   skip_if_not_installed("rmarkdown")
+  skip_if_not_installed("sysfonts")
   local_mocked_bindings(skip_if_no_pdf_snapshot = function() invisible(TRUE))
   names <- c(
     "indiedown.system_fonts",
