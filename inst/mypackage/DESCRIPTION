@@ -23,7 +23,8 @@ Suggests:
     callr,
     pdftools,
     png,
-    systemfonts (>= 1.3.0),
+    showtext,
+    sysfonts,
     testthat (>= 3.0.0),
     tinytex
 Encoding: UTF-8
