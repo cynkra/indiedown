@@ -171,7 +171,7 @@ for the other customization points.
 # \donttest{
 path <- file.path(tempdir(), "mydown")
 create_indiedown_package(path, overwrite = TRUE)
-#> ✔ indiedown skeleton set up at /tmp/RtmpZnrt2D/mydown
+#> ✔ indiedown skeleton set up at /tmp/RtmpG7LNWg/mydown
 #> ℹ See `vignette("indiedown")` for how to customize the mydown package
 # Use Lora, instead of default Roboto
 use_indiedown_gfonts(
