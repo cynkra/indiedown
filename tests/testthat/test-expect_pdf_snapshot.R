@@ -263,6 +263,7 @@ test_that("a skipped PDF snapshot keeps its snapshot files", {
 test_that("a failed rendering keeps the snapshot files", {
   skip_if_not_installed("rmarkdown")
   skip_if_not_installed("sysfonts")
+  skip_if_not_installed("showtext")
   local_mocked_bindings(skip_if_no_pdf_snapshot = function() invisible(TRUE))
   kept <- c("doc-page-01.png", "doc-environment.txt")
   dir <- local_snaps(c(kept, "unused-page-01.png"))
