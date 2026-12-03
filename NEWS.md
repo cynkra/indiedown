@@ -1,5 +1,12 @@
 <!-- NEWS.md is maintained by https://fledge.cynkra.com, contributors should not edit this file -->
 
+# indiedown 0.1.1.9067
+
+## Chore
+
+- Auto-update from GitHub Actions (#167).
+
+
 # indiedown 0.1.1.9066
 
 ## Bug fixes
