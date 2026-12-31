@@ -1,5 +1,12 @@
 <!-- NEWS.md is maintained by https://fledge.cynkra.com, contributors should not edit this file -->
 
+# indiedown 0.1.1.9068
+
+## Continuous integration
+
+- Sync the workflows with cynkra/cynkratemplate (#169).
+
+
 # indiedown 0.1.1.9067
 
 ## Chore
